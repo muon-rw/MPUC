@@ -1,0 +1,164 @@
+### Gameplay
+- Disabled all distance-based and depth-based mob level scaling. Replaced with biome and structure specific bonuses
+- Structures and biomes will now show their name and starting mob level when you enter
+- Blocked Ice and Fire dragon griefing inside claimed chunks, and disabled tamed dragon griefing
+- Enabled Shoulder Surfing automatic first-person switching when indoors or in tight spaces, with eased camera transitions
+- Added Starstone as a x3.0 quality Iron's Jewelry gem
+- Added Ender Arrows (crafted from 8 arrows + 1 Enderitium Gem) that hit Endermen without triggering teleportation and pierce the perched Ender Dragon's arrow immunity
+- Added a craftable basic Archer's Skill Manual (10 slots, +10% ranged damage, +5% draw speed) and enabled archery and martial affixes on spell books
+- Disabled the IDAS Nexus structure
+- Winter'd up the main menu. MERRY CHRISTMAS!!!
+- Reworked reforging unlocks: Building 10 for basic reforging and Building 20 for augmenting and ancient reforging; Underdark origins unlock each tier one step earlier and get a 10% XP discount
+- Disabled accessory slot totems (currently bugged with Punchy)
+
+### Balance
+- Lowered hunger reduction 60% -> 30%
+- Halved Apotheosis affix and gem drop rates (with reduced spawner loot) and lowered Champion spawn chance
+- Lowered initial Just Leveling aptitude XP cost (level 1->2 cost down from 15 to 10 levels)
+- Just Leveling aptitude XP costs now scale exponentially. Higher aptitude levels are significantly more expensive. 
+- Replaced campaign finale Crystal Heart rewards with player-choice aptitude levels (+1 from the tutorial, +2 per chapter finale)
+- Stronger spell cooldown reduction diminishing returns (now starts immediately instead of at 30%, cap lowered 80% -> 65%)
+- Abyssal Shroud's cooldown now doesn't start until after it expires
+- Unified Cataclysm critical damage into Apothic Crit Damage
+- Removed Spirit Sunderer's offhand attribute modifiers
+- Removed Rose Gold as a jewelry gem material
+- Buffed Sacred Robes: +10% -> +12.5% generic spell power and added +5% spell resist per piece
+- Cut Ice and Fire dragon roost and cave spawn rates by 75% and raised minimum spawn distance to 3,000 blocks
+
+### Fixes
+- Fixed a crash when sneaking while breaking a block on an active Sable sublevel / physics contraption
+- Fixed the Clock spawner upgrade setting max delay to -1 and causing nonstop spawns
+- Fixed Ice and Fire trolls being immune to player arrows
+- Patched Archaion's Echo's Grace bow to scale with ranged damage bonuses
+- Fixed fixed-level bosses and dungeon mobs getting over-leveled by structure bonuses, aligned boss dungeon area level cards to their mobs, and raised End, Nether, and Aether mobs that spawned below their dimension minimum
+- Structure upgrade cache loading text now distinguishes cache verification from first-time conversion, and cache generation can be disabled in `raven_core` config
+- Fixed the Shoulder Surfing camera clipping behind or inside Nexus return and exit portals
+
+## Mod changes
+
+### Added
+- [Ender Dragon Plus](https://www.curseforge.com/minecraft/mc-mods/ender-dragon-plus)
+- [HPSlib](https://www.curseforge.com/minecraft/mc-mods/hpslib)
+- [Kiwi 🥝 (Neo/Forge)](https://www.curseforge.com/minecraft/mc-mods/kiwi)
+- [Snow Under Trees](https://www.curseforge.com/minecraft/mc-mods/snow-under-trees)
+- [Snow! Real Magic! ⛄ (Neo/Forge)](https://www.curseforge.com/minecraft/mc-mods/snow-real-magic)
+- [When Dungeons Arise - Seven Seas](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas)
+
+### Updated
+- [[EMF] Entity Model Features [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-model-features): 3.3.12 to 3.3.16
+- [[ETF] Entity Texture Features - [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric): 7.2.7 to 7.2.9
+- [Advanced Core Info (ACI)](https://www.curseforge.com/minecraft/mc-mods/advanced-core-info): 1.5 to 1.6
+- [Advanced Loot Info (ALI)](https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info): 2.5 to 2.6
+- [AmbientSounds 6](https://www.curseforge.com/minecraft/mc-mods/ambientsounds): v6.3.11 to v6.3.12
+- [Amendments](https://www.curseforge.com/minecraft/mc-mods/amendments): 2.3.0 to 2.3.6
+- [Apotheosis x Iron's Spellbooks Compat](https://www.curseforge.com/minecraft/mc-mods/apotheosis-x-irons-spellbooks-compat): 2.2.8 to 2.2.9
+- [Archaion: Echoes of the Fallen](https://www.curseforge.com/minecraft/mc-mods/archaion): 1.4.4 to 1.4.5
+- [AzureLib](https://www.curseforge.com/minecraft/mc-mods/azurelib): 3.2.9 to 3.2.11
+- [Balm](https://www.curseforge.com/minecraft/mc-mods/balm): 21.0.67 to 21.0.68
+- [Bathymetry](https://www.curseforge.com/minecraft/mc-mods/bathymetry): v1.0.4 to v1.0.5
+- [BCLib: New Dawn](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge): 21.0.30 to 21.0.35
+- [Berserker (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/berserker-rpg-class): 3.2.0 to 3.2.1
+- [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge): 21.0.40 to 21.0.44
+- [BetterNether: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge): 21.0.31 to 21.0.35
+- [BiomeSpy](https://www.curseforge.com/minecraft/mc-mods/biomespy): 1.3.3 to 1.4.0
+- [Bountiful Villager](https://www.curseforge.com/minecraft/mc-mods/bountiful-villager): 1.0.6 to 1.1.0
+- [Certain Questing Additions](https://www.curseforge.com/minecraft/mc-mods/certain-questing-additions): 1.2.0.5 to 1.2.1.1
+- [Cerulean](https://www.curseforge.com/minecraft/mc-mods/cerulean): Neoforge 1.0.0 for 1.21.1 to 2.0.0 (NeoForge 1.21.1)
+- [Cloth Config API (Fabric/Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/cloth-config): v15.0.140 to v15.0.166
+- [Collective](https://www.curseforge.com/minecraft/mc-mods/collective): 8.88 to 8.99
+- [Colorwheel](https://www.curseforge.com/minecraft/mc-mods/colorwheel): 1.3.2 to 1.3.3
+- [Complementary Shaders - Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound): r5.10 to r5.10.1
+- [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling): 19.0.5 to 19.0.7
+- [Create Better FPS](https://www.curseforge.com/minecraft/mc-mods/create-better-fps): 1.1.5 to 1.1.6
+- [Create: Sound of Steam](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam): 0.9.2.1 to 0.9.2.2
+- [CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore): v2.13.56 to v2.13.58
+- [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions): 2.7.0 to 2.7.1
+- [Dark Window Bar](https://www.curseforge.com/minecraft/mc-mods/dark-window-bar): DarkWindowBar Neoforge 1.0.0 for 1.21.1 to Dark Window Bar 2.1.0 (NeoForge 1.21.1)
+- [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen): v3.1.5 to v3.2.1
+- [Dungeons Delight](https://www.curseforge.com/minecraft/mc-mods/dungeons-delight): 1.5.2 to 1.5.3
+- [Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling): 1.12.2 to 1.12.3
+- [Epic Structures: Dungeons](https://www.curseforge.com/minecraft/mc-mods/epic-structures-dungeons): dungeons 1.2.5 to Dungeons v1.2.9
+- [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches): 1.11.2-r5.10 to 1.11.7-r5.10.1
+- [Fancy Toasts | Better Advancements](https://www.curseforge.com/minecraft/mc-mods/fancy-toasts): 1.5.1 to 1.6.0
+- [Fancy World Animations](https://www.curseforge.com/minecraft/mc-mods/fwa): 1.3.10 to 1.3.15-patch.2
+- [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu): v3.9.14 to v3.11.2
+- [Flerovium](https://www.curseforge.com/minecraft/mc-mods/flerovium): 1.2.0 to 1.2.1
+- [Forcemaster (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/forcemaster-rpg-class): 3.2.0 to 3.2.1
+- [Fragmentum 🧩 NeoForge](https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge): 5.4 to 5.6
+- [FTB Chunks (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge): 2101.1.24 to 2101.1.25
+- [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge): 2101.1.40 to 2101.1.41
+- [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge): 2101.1.39 to 2101.1.41
+- [FTB Quests Entity Visualization](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-entity-visualization): 1.13.0 to 1.13.1
+- [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat): 21.1.14 to 21.1.15
+- [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib): 4.9.5 to 4.9.6
+- [GTBC's SpellLib/API](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib): 2.2.0 to 3.1.2
+- [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers): 2.4.12 to 2.4.14
+- [Horseman](https://www.curseforge.com/minecraft/mc-mods/horseman): 1.5.13 to 1.5.15
+- [Icarus](https://www.curseforge.com/minecraft/mc-mods/icarus): 4.7.8 to 4.8.1
+- [Immersive Melodies](https://www.curseforge.com/minecraft/mc-mods/immersive-melodies): 0.8.4 to 0.8.6
+- [In Control!](https://www.curseforge.com/minecraft/mc-mods/in-control): 10.3.1 to 10.3.2
+- [Integrated  Seven Seas](https://www.curseforge.com/minecraft/mc-mods/integrated-seven-seas): v1.1 to v1.2
+- [Integrated API](https://www.curseforge.com/minecraft/mc-mods/integrated-api): 1.10.0 to 1.10.1
+- [Iris & Oculus Search](https://www.curseforge.com/minecraft/mc-mods/iris-search): 1.8.4 to 1.9.0
+- [Iris/Oculus Shader Folder](https://www.curseforge.com/minecraft/mc-mods/iris-shader-folder): 1.4.3 to 1.4.5
+- [Ixeris](https://www.curseforge.com/minecraft/mc-mods/ixeris): 4.6.11 to 4.7.1
+- [Jade 🔍](https://www.curseforge.com/minecraft/mc-mods/jade): 15.10.6 to 15.11.0
+- [JAWR: Forbidden Magic](https://www.curseforge.com/minecraft/mc-mods/jawr-forbidden-magic): 0.5.37 to 0.5.42
+- [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap): 6.0.10 to 6.0.11
+- [Just Another Witchery Remake](https://www.curseforge.com/minecraft/mc-mods/just-another-witchery-remake): 0.5.41 to 0.5.43
+- [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei): 19.76.1.481 to 19.76.1.484
+- [Knight Lib](https://www.curseforge.com/minecraft/mc-mods/knight-lib): 2.0.5 to 2.1.1
+- [Kobolds!](https://www.curseforge.com/minecraft/mc-mods/kobolds): V4.0.2 to V4.0.3
+- [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights): 4.8.11 to 4.8.12
+- [Legendary Spellbooks](https://www.curseforge.com/minecraft/mc-mods/legendary-spellbooks): v0.3.2 to v0.4.0
+- [Living Wind](https://www.curseforge.com/minecraft/mc-mods/living-wind): v1.4 to v1.5
+- [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig): 0.6.11 to 0.7.4
+- [MidnightLib](https://www.curseforge.com/minecraft/mc-mods/midnightlib): 1.10.0 to 1.10.1
+- [Misc Tweaks](https://www.curseforge.com/minecraft/mc-mods/misc-tweaks): 1.4.4 to 1.5.2
+- [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix): 5.27.27 to 5.28.0
+- [Modonomicon](https://www.curseforge.com/minecraft/mc-mods/modonomicon): 1.123.1 to 1.123.3
+- [Moog's Structure Lib (moogs_structures)](https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib): 3.4.2 to 4.1.1
+- [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene): 3.8.5 to 3.9.6
+- [MOS - Moog's Ocean Structures](https://www.curseforge.com/minecraft/mc-mods/mos-moogs-ocean-structures): 1.1 to 1.2
+- [MossyLib](https://www.curseforge.com/minecraft/mc-mods/mossylib): v2.0 to v2.1
+- [MTR - Moog's Temples Reimagined](https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined): 2.0.4 to 2.1.1
+- [MVS - Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures): 5.1.3 to 5.2.1
+- [Not Enough Animations](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations): 1.12.7 to 1.12.8
+- [Optimized Block Entities](https://www.curseforge.com/minecraft/mc-mods/obe): 1.2.15 to 1.2.16-patch.1
+- [Punchy! - First person animations](https://www.curseforge.com/minecraft/mc-mods/punchy): 3.2a to 3.2c
+- [Quark](https://www.curseforge.com/minecraft/mc-mods/quark): 489 to 490
+- [Raven Core](https://www.curseforge.com/minecraft/mc-mods/raven-core): 0.4.1 to 0.4.2
+- [Raven's Apoth](https://www.curseforge.com/minecraft/mc-mods/ravens-apoth): 0.1.2 to 0.1.3
+- [Raven's DnD Origins](https://www.curseforge.com/minecraft/mc-mods/ravens-dnd-origins): 0.4.0 to 0.4.1
+- [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options): 2.2.6 to 2.2.9
+- [Reliable Recipes](https://www.curseforge.com/minecraft/mc-mods/reliable-recipes): 3.9.0 to 3.9.1
+- [Reliable Remover](https://www.curseforge.com/minecraft/mc-mods/reliable-remover): 3.9.4 to 3.10.1
+- [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue): 1.1.3 to 1.1.4
+- [RPG Villagers](https://www.curseforge.com/minecraft/mc-mods/rpg-villagers): 1.3.1 to 1.3.3
+- [Shoulder Surfing Reloaded](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded): 5.1.1 to 5.4.0
+- [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d): 1.11.4 to 1.12.0
+- [Slipstream](https://www.curseforge.com/minecraft/mc-mods/slipstream): 0.1 to 0.2
+- [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium): 0.8.13 to 0.8.15
+- [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks): 3.26.23.2263 to 3.26.27.2292
+- [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core): 1.5.43.2504 to 1.5.49.2524
+- [Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage): 1.6.22.2244 to 1.6.28.2278
+- [Sophisticated Storage Create Integration](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration): 0.1.24.252 to 0.1.25.260
+- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered): 1.5.2 to 1.5.5
+- [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries): 4.1.4 to 4.1.6
+- [Tooltip Overhaul](https://www.curseforge.com/minecraft/mc-mods/tooltip-overhaul): 2.1.1 to 2.2.0
+- [TxniLib](https://www.curseforge.com/minecraft/mc-mods/txnilib): Neoforge 1.0.24 for 1.21.1 to 2.1.0 (NeoForge 1.21.1)
+- [Van Backport Compat](https://www.curseforge.com/minecraft/mc-mods/vb-compat): 2.3 to 2.4
+- [Veil Lib](https://www.curseforge.com/minecraft/mc-mods/veil-lib): 4.5.2 to 4.5.3
+- [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones): 21.1.47 to 21.1.48
+- [WorldWeaver: New Dawn](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge): 21.0.32 to 21.0.37
+- [WunderLib: New Dawn](https://www.curseforge.com/minecraft/mc-mods/wunderlib-neoforge): wunderlib-21.0.11 to WunderLib-21.0.12
+
+### Removed
+- [Aether Compat](https://www.curseforge.com/minecraft/data-packs/aether-compat)
+- [Cataclysm Compat](https://www.curseforge.com/minecraft/data-packs/cataclysm-compat)
+- [Iron's Spells 'n Spellbooks Compat](https://www.curseforge.com/minecraft/data-packs/irons-spells-n-spellbooks-compat)
+- [IronSable](https://www.curseforge.com/minecraft/mc-mods/ironsable)
+- [IronSable X Wind's Spellbooks](https://www.curseforge.com/minecraft/mc-mods/ironsable-x-winds-spellbooks)
+- [Quark Compat](https://www.curseforge.com/minecraft/data-packs/quark-compat)
+- [Savage Ender Dragon](https://www.curseforge.com/minecraft/mc-mods/savage-ender-dragon)
+- [Supplementaries Compat](https://www.curseforge.com/minecraft/data-packs/supplementaries-compat)

@@ -1,0 +1,6 @@
+- Fix elemental disciplines and wildshapes being unusable except by players with Op-level permissions (due to a change in Apoli)
+
+## Mod changes
+
+### Updated
+- [Raven's DnD Origins](https://www.curseforge.com/minecraft/mc-mods/ravens-dnd-origins): 0.4.1 to 0.4.2

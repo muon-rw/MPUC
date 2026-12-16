@@ -66,6 +66,11 @@
       "id": "0.4.1",
       "releasedAt": 1797407177516,
       "updateType": "minor_breaking"
+    },
+    {
+      "id": "0.4.2",
+      "releasedAt": 1797415379666,
+      "updateType": "minor_breaking"
     }
   ]
 }

@@ -1,0 +1,13 @@
+- Fixed a crash when using the Pillar of the Resounding Earth spell
+- Changed crash assistant's log upload site back to kostromdan.dev
+- Fix Scourge erroring when attacked when playing on hard difficulty
+- Disabled Streams Reflowing offloading (broken with Lithostitched)  
+- Cleaned up a bit of log spam
+- Changed the default third person camera position (by the way, you can do this with the arrow keys!)
+- Made third person's adaptive switch to first person in constrained spaces less likely to trigger
+
+## Mod changes
+
+### Updated
+- [GTBC's SpellLib/API](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib): 3.1.2 to 2.2.0
+- [Raven Core](https://www.curseforge.com/minecraft/mc-mods/raven-core): 0.4.3 to 0.4.4
